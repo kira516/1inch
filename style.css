@@ -1,0 +1,112 @@
+body{
+    padding: 0px;
+    margin: 0px;
+    width: 80%;
+    margin: 0px auto;
+    background: url(3d-silhouette-fantasy-unicorn-against-space-night-sky.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+} 
+header .head-container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+header .head-container h3{
+    color: white;
+}
+header .head-container .logo{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 10px;
+}
+header .head-container .ancor a{
+    text-decoration: none;
+    margin: 15px;
+    color: white;
+}
+header .head-container .buttons{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+header .head-container .buttons .text{
+    margin-right: 20px;
+    margin-left: 5px;
+    color: white;
+}
+svg{
+    color: white;
+}
+header .head-container .buttons .button{
+    border-radius: 5px;
+    border: 0px;
+    padding: 10px 15px;
+    color: white;
+    cursor: pointer;
+    background: linear-gradient(115deg, purple, pink);
+}
+main section .text-context{
+    padding-top: 70px;
+}
+main section h1{
+    font-size: 60px;
+    margin: 0px;
+    color: white;
+}
+main section .color {
+    color: purple;
+}
+main section p{
+    line-height: 20px;
+    color: white;
+}
+main section h2{
+    color: white;
+}
+main section .ancor2{
+    text-decoration: none;
+    color: white;
+}
+main section .play-store{
+    border: 1px solid grey;
+    margin-left: 20px;
+    display: flex;
+    background-color: black;
+    flex-direction: row;
+    align-items: center;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+main section .botton{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+main section button{
+    padding: 10px 20px;
+    background: linear-gradient(115deg, purple, pink);
+    color: white;
+    cursor: pointer;
+    border: 1px solid white;
+    border-radius: 5px;
+}
+main section .mone{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    background-color: black;
+    margin-top: 223px;
+    border-radius: 7px;
+    border-top: 2px solid grey;
+    border-left: 2px solid grey;
+    border-right: 2px solid grey;
+}
+
+

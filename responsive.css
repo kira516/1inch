@@ -1,0 +1,28 @@
+@media(min-width:992px){
+    header .hamburger{
+        display: none;
+    }
+}
+@media(max-width:668px){
+    main section .mone{
+        display: flex;
+        flex-direction: column;
+    }
+}
+@media(max-width:992px){
+    header .ancor{
+        display: none;
+    }
+    header .buttons svg{
+        display: none;
+    }
+    header .buttons .text{
+        display: none;
+    }
+    header .buttons button{
+        display: none;
+    }
+    main section h1{
+        font-size: 40px;
+    }
+}
